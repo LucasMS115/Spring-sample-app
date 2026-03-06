@@ -2,8 +2,8 @@ package io.github.LucasMS115.spring_sales.validation.constraintValidation;
 
 import io.github.LucasMS115.spring_sales.validation.NotEmptyList;
 
-import javax.validation.ConstraintValidator;
-import javax.validation.ConstraintValidatorContext;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
 import java.util.List;
 
 public class NotEmptyListValidator implements ConstraintValidator<NotEmptyList, List>{

@@ -1,13 +1,11 @@
 package io.github.LucasMS115.spring_sales.domain.entity;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
-import com.sun.istack.NotNull;
+import jakarta.validation.constraints.NotNull;
 import io.github.LucasMS115.spring_sales.domain.enums.OrderStatus;
 import lombok.*;
-import org.hibernate.annotations.Cascade;
-import org.hibernate.annotations.CascadeType;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 import java.util.Set;
@@ -25,7 +23,6 @@ public class OrderInfo {
     private Integer id;
 
     @ManyToOne
-    @Cascade(CascadeType.SAVE_UPDATE)
     @JoinColumn(name = "customer_id")
     @JsonBackReference
     @NotNull

@@ -3,7 +3,7 @@ package io.github.LucasMS115.spring_sales.domain.entity;
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import lombok.*;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 
 @Getter
 @Setter
